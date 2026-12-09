@@ -154,8 +154,8 @@ export default function ProjectsPage() {
           {[
             { v: "$1B+", l: "Transacted, Developed & Planned" },
             { v: "5", l: "Featured Projects" },
-            { v: "3", l: "States" },
-            { v: "7x+", l: "Best Equity Multiple" },
+            { v: "2", l: "States" },
+            { v: "7x+", l: "Best Equity Multiple Realized" },
           ].map((s) => (
             <div key={s.l}>
               <p className="text-white text-2xl font-black">{s.v}</p>
