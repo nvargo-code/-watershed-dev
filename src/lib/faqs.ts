@@ -80,7 +80,7 @@ export const aboutFaqs: FaqItem[] = [
   },
   {
     q: "What is Nathan Vargo's development experience?",
-    a: "Nathan Vargo has more than 18 years of hands-on development experience covering site selection, feasibility, entitlements and rezoning, design team management, capital raising, and construction oversight. Notable projects include The Pecan District, a $1.2 billion mixed-use master plan in Pflugerville; the 97-acre River Park rezoning in Austin; The Edison (354 units) and The Elliott (272 units, HUD 221(d)(4)) apartments; and 21 Pearl student housing in West Campus. He has negotiated more than $100 million in TIRZ financing and serves on the City of Van Alstyne's Capital Improvement Projects Committee.",
+    a: "Nathan Vargo has more than 18 years of hands-on development experience covering site selection, feasibility, entitlements and rezoning, design team management, capital raising, and construction oversight. His work includes executing a $1.2 billion, 46-acre mixed-use master plan in Pflugerville; entitling a 97-acre mixed-use district in Austin; a 354-unit structured wrap apartment project and a 272-unit HUD 221(d)(4) urban garden community; student housing near the University of Texas; and high-rise residential planning in downtown Austin. He has negotiated more than $100 million in TIRZ financing and serves on the City of Van Alstyne's Capital Improvement Projects Committee.",
   },
   {
     q: "What has Watershed Development Group accomplished since 2019?",

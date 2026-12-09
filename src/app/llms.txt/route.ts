@@ -27,7 +27,7 @@ export function GET() {
 ## Founder background
 - Senior Vice President of Development, Presidium Group (2015–2019): led a team of eight, managed a $1 billion pipeline, negotiated $100M+ in TIRZ financing
 - Director of Development, LD&C / Pearlstone Partners (2010–2015)
-- Selected projects: The Pecan District ($1.2B mixed-use master plan, Pflugerville), River Park (97-acre rezoning, Austin), The Edison (354 units, Austin), The Elliott (272 units, HUD 221(d)(4), Pflugerville), 21 Pearl (student housing, West Campus Austin), 48 East Avenue (residential tower, Rainey Street), transit-corridor condominiums on South Congress, East 7th Street, and Burnet Road
+- Selected project experience: mixed-use plan execution ($1.2B, 46-acre master plan, Pflugerville); mixed-use entitlement (97-acre rezoning, Austin); structured wrap multifamily (354 units, Austin); surface-parked urban garden multifamily (272 units, HUD 221(d)(4), Pflugerville); student housing with subgrade podium parking (136 units, West Campus Austin); high-rise residential planning (250 units, Rainey Street district); transit-corridor condominiums on South Congress, East 7th Street, and Burnet Road
 - 2026: City of Van Alstyne Capital Improvement Projects Committee; Van Alstyne EDC task force
 
 ## Track record since 2019

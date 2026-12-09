@@ -23,37 +23,37 @@ const values = [
 
 const trackRecord = [
   {
-    name: "The Pecan District",
+    name: "Mixed-Use Plan Execution",
     location: "Pflugerville, TX",
     type: "$1.2B Mixed-Use Master Plan — 46 Acres",
     desc: "Managed the master plan budget and planning process for a walkable mixed-use urban village, from the first concept drawing through the preliminary subdivision plan and final plat of the first buildable lot. Vacated a county right-of-way, secured TxDOT and federal stream permits, and advanced annexation into a TIRZ to fund garages, roads, and infrastructure.",
   },
   {
-    name: "River Park",
+    name: "Mixed-Use Entitlement",
     location: "East Riverside Corridor, Austin, TX",
     type: "97-Acre Urban District Rezoning",
     desc: "Drove the rezoning and master planning of a 97-acre site planned for 2.65 million square feet of commercial space and more than 2,600 residential units. Ran a national RFP to hire Sasaki as land planner, assembled the mobility and entitlement team, and led the effort through City Council approval after a three-year public process.",
   },
   {
-    name: "The Edison",
+    name: "Structured Wrap",
     location: "East Riverside, Austin, TX",
     type: "354-Unit Class A Multifamily",
     desc: "Managed the design team through construction documents and site and building permits, helped raise the full capital stack (senior debt, mezzanine debt, and common equity), closed financing, managed RFIs and bank draws during construction, and negotiated and oversaw property management through lease-up.",
   },
   {
-    name: "The Elliott",
+    name: "Surface-Parked Urban Garden",
     location: "Pflugerville, TX",
     type: "272-Unit Multifamily — HUD 221(d)(4)",
-    desc: "Selected the site within The Pecan District master plan, hired and managed the design team through permitting, and secured HUD 221(d)(4) construction-to-permanent financing before breaking ground and supporting the owner's representative through construction.",
+    desc: "Selected the site within a 46-acre mixed-use master plan, hired and managed the design team through permitting, and secured HUD 221(d)(4) construction-to-permanent financing before breaking ground and supporting the owner's representative through construction.",
   },
   {
-    name: "21 Pearl",
+    name: "Student Housing with Subgrade Podium Parking",
     location: "West Campus, Austin, TX",
     type: "136-Unit / 273-Bed Student Housing",
     desc: "Brought in late in design to finalize and capitalize the project: identified the senior lender and the family-office equity partner, closed financing, and broke ground. The property was 100% preleased by delivery.",
   },
   {
-    name: "48 East Avenue",
+    name: "High-Rise Planning",
     location: "Rainey Street District, Austin, TX",
     type: "250-Unit Residential Tower",
     desc: "Identified the off-market site, put it under contract, packaged the equity offering, and closed on the land. Assembled and managed the design team for a 27-story residential tower over structured parking and submitted for permit with the City of Austin.",
