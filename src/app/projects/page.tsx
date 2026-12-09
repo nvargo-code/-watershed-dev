@@ -152,7 +152,7 @@ export default function ProjectsPage() {
       <section className="bg-[#0076B6]">
         <div className="max-w-7xl mx-auto px-6 lg:px-10 py-8 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           {[
-            { v: "$500M+", l: "Assets Developed" },
+            { v: "$1B+", l: "Transacted, Developed & Planned" },
             { v: "5", l: "Featured Projects" },
             { v: "3", l: "States" },
             { v: "7x+", l: "Best Equity Multiple" },
