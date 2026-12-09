@@ -11,6 +11,9 @@ export interface Post {
   author: string;
   readTime: string;
   image?: string;
+  updated?: string;
+  takeaways?: string[];
+  faqs?: { q: string; a: string }[];
   content: string;
 }
 
@@ -30,9 +33,12 @@ export function getAllPosts(): Post[] {
         date: data.date,
         category: data.category,
         excerpt: data.excerpt,
-        author: data.author ?? "Watershed Development Group",
+        author: data.author ?? "Nathan Vargo",
         readTime: data.readTime ?? "8 min read",
         image: data.image,
+        updated: data.updated,
+        takeaways: data.takeaways,
+        faqs: data.faqs,
         content,
       };
     })
@@ -50,9 +56,12 @@ export function getPostBySlug(slug: string): Post | undefined {
     date: data.date,
     category: data.category,
     excerpt: data.excerpt,
-    author: data.author ?? "Watershed Development Group",
+    author: data.author ?? "Nathan Vargo",
     readTime: data.readTime ?? "8 min read",
     image: data.image,
+    updated: data.updated,
+    takeaways: data.takeaways,
+    faqs: data.faqs,
     content,
   };
 }
