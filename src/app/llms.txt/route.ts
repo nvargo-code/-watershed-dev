@@ -24,6 +24,12 @@ export function GET() {
 - AI Workflow Consulting: AI tools for document review, research, modeling, and investor materials at real estate firms
 - Creative Covered Land Strategy: income-producing properties held for future redevelopment
 
+## Founder background
+- Senior Vice President of Development, Presidium Group (2015–2019): led a team of eight, managed a $1 billion pipeline, negotiated $100M+ in TIRZ financing
+- Director of Development, LD&C / Pearlstone Partners (2010–2015)
+- Selected projects: The Pecan District ($1.2B mixed-use master plan, Pflugerville), River Park (97-acre rezoning, Austin), The Edison (354 units, Austin), The Elliott (272 units, HUD 221(d)(4), Pflugerville), 21 Pearl (student housing, West Campus Austin), 48 East Avenue (residential tower, Rainey Street), transit-corridor condominiums on South Congress, East 7th Street, and Burnet Road
+- 2026: City of Van Alstyne Capital Improvement Projects Committee; Van Alstyne EDC task force
+
 ## Track record since 2019
 - 2019: Watershed founded (July); Detroit Midtown 1920s apartment restoration acquired with Moontower Capital
 - 2021: Sylvan luxury single-family replat completed, East Travis Heights, Austin (10x+ equity growth)

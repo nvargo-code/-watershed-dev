@@ -11,6 +11,9 @@ export const founder = {
   url: `${SITE_URL}/about`,
   image: `${SITE_URL}/Images/Vargo%20Headshot/generated-image%20(1).png`,
   worksFor: { "@id": `${SITE_URL}/#organization` },
+  sameAs: ["https://www.linkedin.com/in/nathan-vargo-8b99256"],
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Western Michigan University" },
+  memberOf: { "@type": "Organization", name: "City of Van Alstyne Capital Improvement Projects Committee" },
   description:
     "Commercial real estate developer since 2008 who has transacted, developed, and planned more than $1 billion in real estate assets across Texas, including multifamily, mixed-use, warehouse, hospitality, and residential subdivisions.",
 };

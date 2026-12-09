@@ -76,11 +76,11 @@ export const servicesFaqs: FaqItem[] = [
 export const aboutFaqs: FaqItem[] = [
   {
     q: "Who founded Watershed Development Group?",
-    a: "Watershed Development Group was founded in July 2019 by Nathan \"Nate\" Vargo, a Texas commercial real estate developer whose career began in 2008. Over his career he has transacted, developed, and planned more than $1 billion in real estate assets, and he has held senior development executive roles at Austin development firms before founding Watershed.",
+    a: "Watershed Development Group was founded in July 2019 by Nathan \"Nate\" Vargo, a Texas commercial real estate developer whose career began in 2008. Over his career he has transacted, developed, and planned more than $1 billion in real estate assets, Before founding Watershed he was Senior Vice President of Development at Presidium Group (2015–2019), managing a $1 billion pipeline, and Director of Development at LD&C, now Pearlstone Partners (2010–2015).",
   },
   {
     q: "What is Nathan Vargo's development experience?",
-    a: "Nathan Vargo has more than 18 years of hands-on development experience covering site selection, feasibility, entitlements and rezoning, design team management, capital raising, and construction oversight. His work spans multifamily, mixed-use master plans, residential lot development, urban hospitality, and value-add repositioning in Austin, Dallas-Fort Worth, and beyond.",
+    a: "Nathan Vargo has more than 18 years of hands-on development experience covering site selection, feasibility, entitlements and rezoning, design team management, capital raising, and construction oversight. Notable projects include The Pecan District, a $1.2 billion mixed-use master plan in Pflugerville; the 97-acre River Park rezoning in Austin; The Edison (354 units) and The Elliott (272 units, HUD 221(d)(4)) apartments; and 21 Pearl student housing in West Campus. He has negotiated more than $100 million in TIRZ financing and serves on the City of Van Alstyne's Capital Improvement Projects Committee.",
   },
   {
     q: "What has Watershed Development Group accomplished since 2019?",

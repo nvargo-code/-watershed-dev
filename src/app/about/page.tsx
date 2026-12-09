@@ -21,6 +21,51 @@ const values = [
   "Vertically integrated execution capability",
 ];
 
+const trackRecord = [
+  {
+    name: "The Pecan District",
+    location: "Pflugerville, TX",
+    type: "$1.2B Mixed-Use Master Plan — 46 Acres",
+    desc: "Managed the master plan budget and planning process for a walkable mixed-use urban village, from the first concept drawing through the preliminary subdivision plan and final plat of the first buildable lot. Vacated a county right-of-way, secured TxDOT and federal stream permits, and advanced annexation into a TIRZ to fund garages, roads, and infrastructure.",
+  },
+  {
+    name: "River Park",
+    location: "East Riverside Corridor, Austin, TX",
+    type: "97-Acre Urban District Rezoning",
+    desc: "Drove the rezoning and master planning of a 97-acre site planned for 2.65 million square feet of commercial space and more than 2,600 residential units. Ran a national RFP to hire Sasaki as land planner, assembled the mobility and entitlement team, and led the effort through City Council approval after a three-year public process.",
+  },
+  {
+    name: "The Edison",
+    location: "East Riverside, Austin, TX",
+    type: "354-Unit Class A Multifamily",
+    desc: "Managed the design team through construction documents and site and building permits, helped raise the full capital stack (senior debt, mezzanine debt, and common equity), closed financing, managed RFIs and bank draws during construction, and negotiated and oversaw property management through lease-up.",
+  },
+  {
+    name: "The Elliott",
+    location: "Pflugerville, TX",
+    type: "272-Unit Multifamily — HUD 221(d)(4)",
+    desc: "Selected the site within The Pecan District master plan, hired and managed the design team through permitting, and secured HUD 221(d)(4) construction-to-permanent financing before breaking ground and supporting the owner's representative through construction.",
+  },
+  {
+    name: "21 Pearl",
+    location: "West Campus, Austin, TX",
+    type: "136-Unit / 273-Bed Student Housing",
+    desc: "Brought in late in design to finalize and capitalize the project: identified the senior lender and the family-office equity partner, closed financing, and broke ground. The property was 100% preleased by delivery.",
+  },
+  {
+    name: "48 East Avenue",
+    location: "Rainey Street District, Austin, TX",
+    type: "250-Unit Residential Tower",
+    desc: "Identified the off-market site, put it under contract, packaged the equity offering, and closed on the land. Assembled and managed the design team for a 27-story residential tower over structured parking and submitted for permit with the City of Austin.",
+  },
+  {
+    name: "Transit-Corridor Condominiums",
+    location: "South Congress, East 7th Street & Burnet Road, Austin, TX",
+    type: "20, 19 & 36-Unit Infill Projects",
+    desc: "Selected sites near Austin's bus rapid transit and rail stations, managed design and permitting, raised senior debt and equity, closed financing, and oversaw construction for three infill condominium buildings, including ground-floor retail on Burnet Road.",
+  },
+];
+
 const milestones = [
   { year: "2019", title: "Watershed Founded", desc: "Nathan Vargo founds Watershed Development Group in Austin, Texas, after a decade leading development for Austin firms." },
   { year: "2019", title: "Detroit Acquisition", desc: "Acquires a 1920s brick apartment property in Midtown Detroit with Moontower Capital for a historic value-add restoration." },
@@ -159,6 +204,9 @@ export default function AboutPage() {
               <p className="text-gray-600 leading-relaxed">
                 Mr. Vargo founded Watershed Development Group to bring institutional-quality development expertise to projects of all sizes — and to create a consulting platform that gives developers, investors, and landowners access to the same rigor applied to Watershed&rsquo;s own portfolio.
               </p>
+              <p className="text-gray-600 leading-relaxed">
+                In 2026, Mr. Vargo was appointed to the City of Van Alstyne&rsquo;s Capital Improvement Projects Committee, advising City Council on impact fee implementation, and serves on the Van Alstyne Economic Development Corporation task force advising on land use and zoning for EDC-owned property.
+              </p>
 
               <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-6">
                 {[
@@ -174,6 +222,29 @@ export default function AboutPage() {
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Founder track record */}
+      <section className="py-20 bg-[#EDF2F7]">
+        <div className="max-w-7xl mx-auto px-6 lg:px-10">
+          <div className="max-w-3xl mb-14">
+            <p className="text-[#0076B6] text-xs font-semibold tracking-[0.3em] uppercase mb-4">Before Watershed</p>
+            <h2 className="text-4xl font-black text-[#0b1220] uppercase leading-tight mb-6">Founder&rsquo;s Track Record</h2>
+            <p className="text-gray-600 text-lg leading-relaxed">
+              Before founding Watershed in 2019, Nathan Vargo spent a decade leading development in Austin — as Senior Vice President of Development at Presidium Group (2015–2019), where he built a team of eight, managed a $1 billion development pipeline, and negotiated more than $100 million in Tax Increment Reinvestment Zone (TIRZ) financing, and as Director of Development at LD&amp;C, now Pearlstone Partners (2010–2015). Selected projects:
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {trackRecord.map((p) => (
+              <div key={p.name} className="bg-white p-8 border-t-2 border-[#0076B6]">
+                <p className="text-[#0076B6] text-xs font-semibold uppercase tracking-widest mb-3">{p.type}</p>
+                <h3 className="text-xl font-black text-[#0b1220] uppercase leading-tight mb-1">{p.name}</h3>
+                <p className="text-gray-400 text-xs uppercase tracking-wide mb-4">{p.location}</p>
+                <p className="text-gray-600 text-sm leading-relaxed">{p.desc}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
