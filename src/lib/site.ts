@@ -43,7 +43,6 @@ export const organization = {
     "Tax Increment Reinvestment Zones (TIRZ)",
     "Public Improvement Districts (PID)",
     "Municipal Utility Districts (MUD)",
-    "Opportunity Zones",
     "Multifamily development",
     "Single-family lot development",
     "Covered land investment",

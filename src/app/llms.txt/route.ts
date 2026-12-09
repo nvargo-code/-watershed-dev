@@ -17,7 +17,7 @@ export function GET() {
 - Development Advisory & Feasibility: feasibility studies, market analysis, financial modeling, pre-construction strategy
 - Capital Markets & Finance Advisory: debt and equity capital formation, joint venture and GP/LP structuring, mezzanine and preferred equity
 - Site Selection & Acquisitions: market and submarket analysis, site scoring, acquisition underwriting, off-market sourcing
-- Government Incentives & Financing: TIRZ, PID, MUD, LIHTC, Historic Tax Credits, Opportunity Zones
+- Government Incentives & Financing: TIRZ, PID, MUD, LIHTC, Historic Tax Credits
 - Entitlements & Permitting Strategy: zoning analysis, variances, site plan and permitting strategy in Austin and DFW
 - Project Management: owner's representation, budget and schedule control, draw management, lender and investor reporting
 - Asset Management & Repositioning: value-add planning, lease-up, recapitalization, disposition strategy

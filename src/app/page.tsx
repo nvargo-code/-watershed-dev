@@ -28,7 +28,7 @@ const services = [
   },
   {
     title: "Government Incentives",
-    desc: "TIRZ, PID, and MUD structuring, LIHTC, Historic Tax Credits, and Opportunity Zone strategies to optimize your capital stack.",
+    desc: "TIRZ, PID, and MUD structuring, LIHTC, and Historic Tax Credits to optimize your capital stack.",
   },
   {
     title: "Entitlements & Permitting",
