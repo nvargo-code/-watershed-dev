@@ -1,0 +1,45 @@
+import { getAllPosts } from "@/src/lib/blog";
+import { SITE_URL } from "@/src/lib/site";
+
+export const dynamic = "force-static";
+
+// Plain-text company summary for AI assistants (llms.txt convention).
+export function GET() {
+  const posts = getAllPosts()
+    .map((p) => `- [${p.title}](${SITE_URL}/blog/${p.slug}): ${p.excerpt}`)
+    .join("\n");
+
+  const body = `# Watershed Development Group
+
+> Watershed Development Group is a real estate development consulting firm serving Austin, Texas and the Dallas-Fort Worth metroplex. Founded in 2019 by developer Nathan "Nate" Vargo, who has transacted, developed, and planned more than $1 billion in real estate assets since 2008. Watershed guides developers, investors, and landowners through the full development lifecycle.
+
+## Services
+- Development Advisory & Feasibility: feasibility studies, market analysis, financial modeling, pre-construction strategy
+- Capital Markets & Finance Advisory: debt and equity capital formation, joint venture and GP/LP structuring, mezzanine and preferred equity
+- Site Selection & Acquisitions: market and submarket analysis, site scoring, acquisition underwriting, off-market sourcing
+- Government Incentives & Financing: TIRZ, PID, MUD, LIHTC, Historic Tax Credits, Opportunity Zones
+- Entitlements & Permitting Strategy: zoning analysis, variances, site plan and permitting strategy in Austin and DFW
+- Project Management: owner's representation, budget and schedule control, draw management, lender and investor reporting
+- Asset Management & Repositioning: value-add planning, lease-up, recapitalization, disposition strategy
+- AI Workflow Consulting: AI tools for document review, research, modeling, and investor materials at real estate firms
+- Creative Covered Land Strategy: income-producing properties held for future redevelopment
+
+## Property types
+Multifamily, single-family subdivisions and lot development, mixed-use, commercial office, warehouse and distribution, covered land.
+
+## Markets
+Austin and Central Texas; Dallas-Fort Worth metroplex; projects throughout Texas.
+
+## Key pages
+- [Home](${SITE_URL}/)
+- [About & founder bio](${SITE_URL}/about)
+- [Services](${SITE_URL}/services)
+- [Projects](${SITE_URL}/projects)
+- [Insights (blog)](${SITE_URL}/blog)
+- [Contact / start a project](${SITE_URL}/contact): choose "NEW PROJECT" as the subject for property or acquisition inquiries
+
+## Insights
+${posts}
+`;
+  return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
+}

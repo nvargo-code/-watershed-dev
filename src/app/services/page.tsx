@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
+import FAQ from "@/src/components/FAQ";
+import JsonLd from "@/src/components/JsonLd";
+import { servicesFaqs } from "@/src/lib/faqs";
+import { SITE_URL } from "@/src/lib/site";
 import Link from "next/link";
 import { ArrowRight, BarChart2, DollarSign, Search, FileText, HardHat, Percent, Building2, Layers, Cpu } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/services" },
   title: "Services",
   description:
     "Watershed Development Group offers full-lifecycle real estate development consulting services in Austin, TX and DFW — from feasibility and capital markets to entitlements, project management, and government incentives.",
@@ -186,6 +191,27 @@ export default function ServicesPage() {
           ))}
         </div>
       </section>
+
+      {/* FAQ */}
+      <FAQ items={servicesFaqs} tone="gray" title="Services FAQ" intro="Common questions about feasibility, financing, entitlements, and how a Watershed engagement works." />
+
+      <JsonLd
+        data={services.map((svc) => ({
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: svc.title,
+          description: svc.desc,
+          serviceType: svc.title,
+          url: `${SITE_URL}/services`,
+          provider: { "@id": `${SITE_URL}/#organization` },
+          areaServed: ["Austin, Texas", "Dallas-Fort Worth, Texas"],
+          hasOfferCatalog: {
+            "@type": "OfferCatalog",
+            name: svc.title,
+            itemListElement: svc.bullets.map((b) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: b } })),
+          },
+        }))}
+      />
 
       {/* CTA */}
       <section className="py-24 bg-[#0b1220]">

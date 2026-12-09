@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
+import FAQ from "@/src/components/FAQ";
+import { homeFaqs } from "@/src/lib/faqs";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, TrendingUp, MapPin, Award, Users } from "lucide-react";
 import { getAllPosts } from "@/src/lib/blog";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: "Real Estate Development Consulting — Austin & Dallas-Fort Worth",
   description:
     "Watershed Development Group delivers full-lifecycle real estate development consulting services across Austin, TX and the DFW metroplex. From feasibility to completion.",
@@ -25,7 +28,7 @@ const services = [
   },
   {
     title: "Government Incentives",
-    desc: "TIF, NMTC, LIHTC, Historic Tax Credits, Opportunity Zone structuring, and HUD financing programs to optimize your capital stack.",
+    desc: "TIRZ, PID, and MUD structuring, LIHTC, Historic Tax Credits, and Opportunity Zone strategies to optimize your capital stack.",
   },
   {
     title: "Entitlements & Permitting",
@@ -38,10 +41,10 @@ const services = [
 ];
 
 const stats = [
-  { value: "$500M+", label: "Assets Transacted & Developed" },
+  { value: "$1B+", label: "Assets Transacted & Developed" },
   { value: "3", label: "Property Categories" },
   { value: "2", label: "Major Texas Markets" },
-  { value: "15+", label: "Years of Experience" },
+  { value: "18+", label: "Years of Experience" },
 ];
 
 export default function Home() {
@@ -333,6 +336,9 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      {/* FAQ */}
+      <FAQ items={homeFaqs} tone="gray" intro="Straight answers about how Watershed Development Group works with developers, investors, and landowners in Austin and Dallas-Fort Worth." />
 
       {/* CTA */}
       <section className="py-24 bg-[#0076B6]">

@@ -4,6 +4,7 @@ import Image from "next/image";
 import { ArrowRight, CheckCircle } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: "About",
   description:
     "Learn about Watershed Development Group — a coalition of real estate professionals delivering development consulting services in Austin and Dallas-Fort Worth, Texas.",
@@ -138,7 +139,7 @@ export default function AboutPage() {
                 Nathan Vargo is an experienced commercial property developer with an intimate understanding of capital markets. His career in real estate spans from 2008, during which he has held key principal and development executive positions across a broad range of asset classes and transaction structures.
               </p>
               <p className="text-gray-600 leading-relaxed">
-                Over his career, Mr. Vargo has transacted, developed, and planned more than $500 million in real estate assets — including multifamily, mixed-use projects, commercial office, warehouse and distribution facilities, and residential housing across Texas and beyond.
+                Over his career, Mr. Vargo has transacted, developed, and planned more than $1 billion in real estate assets — including multifamily, mixed-use projects, commercial office, warehouse and distribution facilities, and residential housing across Texas and beyond.
               </p>
               <p className="text-gray-600 leading-relaxed">
                 He brings extensive hands-on industry knowledge and has been meaningfully involved in several transcendent projects in the greater Texas market, with deep expertise in the Austin and Dallas-Fort Worth metroplex. His experience spans ground-up construction, adaptive reuse, value-add repositioning, and large-scale residential subdivision development.
@@ -149,7 +150,7 @@ export default function AboutPage() {
 
               <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-6">
                 {[
-                  { value: "$500M+", label: "Assets Developed" },
+                  { value: "$1B+", label: "Transacted, Developed & Planned" },
                   { value: "2008", label: "Career Began" },
                   { value: "Texas", label: "Primary Market" },
                   { value: "All Asset Classes", label: "Experience" },

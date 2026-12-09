@@ -5,6 +5,7 @@ import { ArrowRight, Clock } from "lucide-react";
 import { getAllPosts } from "@/src/lib/blog";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog" },
   title: "Development Insights",
   description:
     "Market intelligence, development strategy, and real estate analysis from Watershed Development Group — focused on Austin, TX and the Dallas-Fort Worth metroplex.",

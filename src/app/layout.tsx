@@ -3,10 +3,13 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/src/components/Header";
 import Footer from "@/src/components/Footer";
+import JsonLd from "@/src/components/JsonLd";
+import { SITE_URL, organization } from "@/src/lib/site";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Watershed Development Group | Real Estate Development Consulting — Austin & DFW",
     template: "%s | Watershed Development Group",
@@ -19,7 +22,7 @@ export const metadata: Metadata = {
     "DFW real estate developer",
     "Austin development advisory",
     "capital markets real estate Texas",
-    "TIF NMTC financing Austin",
+    "TIRZ PID MUD financing Texas",
     "multifamily development consulting",
     "commercial real estate development Texas",
     "Watershed Development Group",
@@ -40,6 +43,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
+        <JsonLd data={organization} />
         <Header />
         <main>{children}</main>
         <Footer />

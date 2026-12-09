@@ -4,6 +4,7 @@ import Image from "next/image";
 import { ArrowRight, MapPin } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/projects" },
   title: "Projects",
   description:
     "Explore Watershed Development Group's track record across multifamily, hospitality, single-family subdivision, and creative covered land projects in Texas and beyond.",
