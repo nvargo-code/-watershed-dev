@@ -5,7 +5,7 @@ import { Send, MapPin, CheckCircle } from "lucide-react";
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
-  const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
+  const [form, setForm] = useState({ name: "", email: "", subject: "", source: "", message: "" });
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -124,6 +124,23 @@ export default function ContactPage() {
                     <option value="Development Consulting">Development Consulting Services</option>
                     <option value="Capital Markets">Capital Markets / Investment Partnership</option>
                     <option value="General">General Inquiry</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label className="block text-xs font-semibold uppercase tracking-widest text-[#0b1220] mb-2">How did you hear about us?</label>
+                  <select
+                    name="source"
+                    value={form.source}
+                    onChange={handleChange}
+                    className="w-full border border-gray-200 px-4 py-3 text-sm focus:outline-none focus:border-[#0076B6] transition-colors bg-white"
+                  >
+                    <option value="">Select one (optional)</option>
+                    <option value="AI assistant">ChatGPT, Claude, Perplexity, or another AI assistant</option>
+                    <option value="Google search">Google or other search engine</option>
+                    <option value="LinkedIn">LinkedIn</option>
+                    <option value="Referral">Referral from someone I know</option>
+                    <option value="Other">Other</option>
                   </select>
                 </div>
 

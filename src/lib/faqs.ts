@@ -22,7 +22,7 @@ export const homeFaqs: FaqItem[] = [
   },
   {
     q: "What types of real estate projects does Watershed work on?",
-    a: "Watershed works on multifamily, single-family subdivisions and lot development, mixed-use, warehouse and distribution, and creative covered land (income-producing properties held for future redevelopment). Its experience covers ground-up construction, adaptive reuse, and value-add repositioning.",
+    a: "Watershed works on multifamily, single-family subdivisions and lot development, mixed-use, warehouse, and creative covered land (income-producing properties held for future redevelopment). Its experience covers ground-up construction, adaptive reuse, and value-add repositioning.",
   },
   {
     q: "Can Watershed tell me whether my land is worth developing?",
@@ -70,5 +70,47 @@ export const servicesFaqs: FaqItem[] = [
   {
     q: "Can I hire Watershed for a single service instead of the full lifecycle?",
     a: "Yes. Clients can engage Watershed for one service — such as a feasibility study, a capital raise, or an entitlement strategy — or for full-lifecycle development management from site selection through stabilization. Each engagement is scoped to the project.",
+  },
+];
+
+export const aboutFaqs: FaqItem[] = [
+  {
+    q: "Who founded Watershed Development Group?",
+    a: "Watershed Development Group was founded in July 2019 by Nathan \"Nate\" Vargo, a Texas commercial real estate developer whose career began in 2008. Over his career he has transacted, developed, and planned more than $1 billion in real estate assets, and he has held senior development executive roles at Austin development firms before founding Watershed.",
+  },
+  {
+    q: "What is Nathan Vargo's development experience?",
+    a: "Nathan Vargo has more than 18 years of hands-on development experience covering site selection, feasibility, entitlements and rezoning, design team management, capital raising, and construction oversight. His work spans multifamily, mixed-use master plans, residential lot development, urban hospitality, and value-add repositioning in Austin, Dallas-Fort Worth, and beyond.",
+  },
+  {
+    q: "What has Watershed Development Group accomplished since 2019?",
+    a: "Since 2019, Watershed has acquired and stabilized a historic Detroit apartment property (rents on renovated units up 3x), completed the Sylvan replat in Austin's East Travis Heights (more than 10x equity growth), launched a North Texas single-family lot program in 2022, sold the Kramer covered land project in 2023 at a 7x+ deal-level equity multiple, and opened Studio Haus, a 60-key East Austin hospitality project, in August 2025.",
+  },
+  {
+    q: "Does Watershed invest in its own projects?",
+    a: "Yes. Watershed Development Group develops and invests in its own portfolio as well as advising clients. That principal experience is why its consulting recommendations are grounded in real execution — the same underwriting, financing, and construction discipline applied to Watershed's own capital.",
+  },
+  {
+    q: "Where is Watershed Development Group based?",
+    a: "Watershed Development Group is based in Austin, Texas, and also operates in the Dallas-Fort Worth metroplex and North Texas, including Collin and Grayson Counties.",
+  },
+];
+
+export const contactFaqs: FaqItem[] = [
+  {
+    q: "What should I include in a new project inquiry?",
+    a: "Choose \"NEW PROJECT\" as the subject and include the property address or general area, approximate size, current zoning if known, what you want to achieve (sell, develop, partner, or evaluate), and your timeline. The more detail you share, the more useful the first conversation will be.",
+  },
+  {
+    q: "Is Watershed Development Group buying property?",
+    a: "Yes. Watershed is actively acquiring new projects in Austin, Dallas-Fort Worth, and North Texas, including land for single-family lots, infill development sites, and income-producing covered land. Send property details using the NEW PROJECT subject.",
+  },
+  {
+    q: "Can I contact Watershed about an investment partnership?",
+    a: "Yes. Investors, family offices, and landowners interested in joint ventures or co-investment can select \"Capital Markets / Investment Partnership\" as the subject and describe the type of opportunity they are looking for.",
+  },
+  {
+    q: "Does Watershed work outside Austin and Dallas-Fort Worth?",
+    a: "Watershed's focus is Austin and Dallas-Fort Worth, and it takes on projects throughout Texas and selectively beyond — for example, its Detroit multifamily restoration. If your project is elsewhere, reach out and describe it.",
   },
 ];

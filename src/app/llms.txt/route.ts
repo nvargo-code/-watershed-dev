@@ -24,8 +24,15 @@ export function GET() {
 - AI Workflow Consulting: AI tools for document review, research, modeling, and investor materials at real estate firms
 - Creative Covered Land Strategy: income-producing properties held for future redevelopment
 
+## Track record since 2019
+- 2019: Watershed founded (July); Detroit Midtown 1920s apartment restoration acquired with Moontower Capital
+- 2021: Sylvan luxury single-family replat completed, East Travis Heights, Austin (10x+ equity growth)
+- 2022: North Texas single-family lot program launched in Grayson and Collin Counties with Mitchell Development
+- 2023: Kramer office-to-education covered land project near The Domain sold (7x+ deal-level equity multiple, 3.5x to investors); Detroit stabilized (3x rents on renovated units)
+- 2025: Studio Haus, 60-key hospitality project on East 6th Street, Austin, opened in August
+
 ## Property types
-Multifamily, single-family subdivisions and lot development, mixed-use, warehouse and distribution, covered land.
+Multifamily, single-family subdivisions and lot development, mixed-use, warehouse, covered land.
 
 ## Markets
 Austin and Central Texas; Dallas-Fort Worth metroplex; projects throughout Texas.

@@ -12,7 +12,7 @@ export const founder = {
   image: `${SITE_URL}/Images/Vargo%20Headshot/generated-image%20(1).png`,
   worksFor: { "@id": `${SITE_URL}/#organization` },
   description:
-    "Commercial real estate developer since 2008 who has transacted, developed, and planned more than $1 billion in real estate assets across Texas, including multifamily, mixed-use, industrial, and residential subdivisions.",
+    "Commercial real estate developer since 2008 who has transacted, developed, and planned more than $1 billion in real estate assets across Texas, including multifamily, mixed-use, warehouse, hospitality, and residential subdivisions.",
 };
 
 export const organization = {

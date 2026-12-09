@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import FAQ from "@/src/components/FAQ";
+import { aboutFaqs } from "@/src/lib/faqs";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, CheckCircle } from "lucide-react";
@@ -17,6 +19,16 @@ const values = [
   "Community-first development philosophy",
   "Transparent partnership with investors",
   "Vertically integrated execution capability",
+];
+
+const milestones = [
+  { year: "2019", title: "Watershed Founded", desc: "Nathan Vargo founds Watershed Development Group in Austin, Texas, after a decade leading development for Austin firms." },
+  { year: "2019", title: "Detroit Acquisition", desc: "Acquires a 1920s brick apartment property in Midtown Detroit with Moontower Capital for a historic value-add restoration." },
+  { year: "2021", title: "Sylvan Replat", desc: "Completes the replat of the Sylvan luxury single-family subdivision in East Travis Heights, Austin — ultimately more than 10x equity growth." },
+  { year: "2022", title: "North Texas Lot Program", desc: "Launches a single-family lot development program in Grayson and Collin Counties with Mitchell Development, delivering finished lots to national homebuilders." },
+  { year: "2023", title: "Kramer Sold", desc: "Sells the Kramer office-to-education covered land project near The Domain at a 7x+ deal-level equity multiple (3.5x to investors)." },
+  { year: "2023", title: "Detroit Stabilized", desc: "Detroit restoration reaches stabilization, with rents on renovated units up 3x." },
+  { year: "2025", title: "Studio Haus Opens", desc: "Opens Studio Haus in August 2025 — a 60-key hospitality project in Austin's East 6th Street transit-oriented district." },
 ];
 
 const focusAreas = [
@@ -139,7 +151,7 @@ export default function AboutPage() {
                 Nathan Vargo is an experienced commercial property developer with an intimate understanding of capital markets. His career in real estate spans from 2008, during which he has held key principal and development executive positions across a broad range of asset classes and transaction structures.
               </p>
               <p className="text-gray-600 leading-relaxed">
-                Over his career, Mr. Vargo has transacted, developed, and planned more than $1 billion in real estate assets — including multifamily, mixed-use projects, commercial office, warehouse and distribution facilities, and residential housing across Texas and beyond.
+                Over his career, Mr. Vargo has transacted, developed, and planned more than $1 billion in real estate assets — including multifamily, mixed-use projects, warehouse facilities, and residential housing across Texas and beyond.
               </p>
               <p className="text-gray-600 leading-relaxed">
                 He brings extensive hands-on industry knowledge and has been meaningfully involved in several transcendent projects in the greater Texas market, with deep expertise in the Austin and Dallas-Fort Worth metroplex. His experience spans ground-up construction, adaptive reuse, value-add repositioning, and large-scale residential subdivision development.
@@ -165,6 +177,37 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      {/* Milestones */}
+      <section className="py-20 bg-[#0b1220]">
+        <div className="max-w-7xl mx-auto px-6 lg:px-10">
+          <div className="max-w-3xl mb-14">
+            <p className="text-[#0076B6] text-xs font-semibold tracking-[0.3em] uppercase mb-4">Since 2019</p>
+            <h2 className="text-4xl font-black text-white uppercase leading-tight">Watershed Milestones</h2>
+          </div>
+          <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10">
+            {milestones.map((m) => (
+              <li key={m.title} className="bg-[#162035] p-8">
+                <p className="text-[#0076B6] text-3xl font-black mb-4">{m.year}</p>
+                <h3 className="text-white text-lg font-bold uppercase mb-3">{m.title}</h3>
+                <p className="text-white/50 text-sm leading-relaxed">{m.desc}</p>
+              </li>
+            ))}
+            <li className="bg-[#0076B6] p-8 flex flex-col justify-between">
+              <p className="text-white text-3xl font-black mb-4">Next</p>
+              <div>
+                <h3 className="text-white text-lg font-bold uppercase mb-3">Your Project</h3>
+                <Link href="/contact" className="inline-flex items-center gap-2 text-white text-sm font-semibold uppercase tracking-wide underline hover:no-underline">
+                  Start a Conversation <ArrowRight size={14} />
+                </Link>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <FAQ items={aboutFaqs} tone="gray" title="About Watershed" intro="Background on Watershed Development Group, its founder, and its track record since 2019." />
 
       {/* CTA */}
       <section className="py-20 bg-[#0076B6]">

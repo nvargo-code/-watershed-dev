@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import FAQ from "@/src/components/FAQ";
+import { contactFaqs } from "@/src/lib/faqs";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -8,5 +10,10 @@ export const metadata: Metadata = {
 };
 
 export default function ContactLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      {children}
+      <FAQ items={contactFaqs} tone="gray" title="Before You Reach Out" showCta={false} />
+    </>
+  );
 }
