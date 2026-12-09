@@ -22,7 +22,7 @@ export const homeFaqs: FaqItem[] = [
   },
   {
     q: "What types of real estate projects does Watershed work on?",
-    a: "Watershed works on multifamily, single-family subdivisions and lot development, mixed-use, commercial office, warehouse and distribution, and creative covered land (income-producing properties held for future redevelopment). Its experience covers ground-up construction, adaptive reuse, and value-add repositioning.",
+    a: "Watershed works on multifamily, single-family subdivisions and lot development, mixed-use, warehouse and distribution, and creative covered land (income-producing properties held for future redevelopment). Its experience covers ground-up construction, adaptive reuse, and value-add repositioning.",
   },
   {
     q: "Can Watershed tell me whether my land is worth developing?",

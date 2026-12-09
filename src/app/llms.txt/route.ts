@@ -25,7 +25,7 @@ export function GET() {
 - Creative Covered Land Strategy: income-producing properties held for future redevelopment
 
 ## Property types
-Multifamily, single-family subdivisions and lot development, mixed-use, commercial office, warehouse and distribution, covered land.
+Multifamily, single-family subdivisions and lot development, mixed-use, warehouse and distribution, covered land.
 
 ## Markets
 Austin and Central Texas; Dallas-Fort Worth metroplex; projects throughout Texas.
